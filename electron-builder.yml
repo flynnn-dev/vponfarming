@@ -1,0 +1,33 @@
+appId: com.virtualphonefarm.desktop
+productName: Virtual Phone Farm
+copyright: Copyright © 2026 Virtual Phone Farm
+npmRebuild: false
+asar: true
+asarUnpack:
+  - node_modules/better-sqlite3/**
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+  - node_modules/better-sqlite3/**
+  - node_modules/node-addon-api/**
+extraResources:
+  - from: backend/database/migrations
+    to: migrations
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: Virtual-Phone-Farm-Setup-${version}-${arch}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Virtual Phone Farm
+  uninstallDisplayName: Virtual Phone Farm

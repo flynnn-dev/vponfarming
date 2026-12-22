@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@shared/*": ["./shared/*"],
+      "@backend/*": ["./backend/*"]
+    }
+  },
+  "include": ["shared/**/*.ts", "backend/**/*.ts", "electron/**/*.ts", "tests/**/*.ts", "drizzle.config.ts", "vitest.config.mts", "vitest.integration.config.mts"]
+}

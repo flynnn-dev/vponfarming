@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+storage/*.db
+storage/*.db-*
+storage/videos/*
+storage/images/*
+storage/backups/*
+storage/runtime/
+!storage/**/.gitkeep
+.vite/
+coverage/
+.env
